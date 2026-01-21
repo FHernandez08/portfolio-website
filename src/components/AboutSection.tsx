@@ -33,9 +33,9 @@ export function AboutSection() {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-teal-500 via-purple-500 to-orange-500 rounded-2xl blur-2xl opacity-20"></div>
               <img 
-                src="https://images.unsplash.com/photo-1737575655055-e3967cbefd03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGRldmVsb3BlcnxlbnwxfHx8fDE3NjU5MjA2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080"
-                alt="Developer portrait"
-                className="relative rounded-2xl shadow-2xl w-full object-cover aspect-square"
+                src="/profile.jpeg"
+                alt="Fidel Hernandez"
+                className="w-40 h-40 rounded-full object-cover border-2 border-purple-500 shadow-lg"
               />
             </div>
           </motion.div>

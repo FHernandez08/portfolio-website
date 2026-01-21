@@ -9,7 +9,7 @@ export function ProjectsSection() {
       description:
         'Full-stack e-commerce web app with production deployment, authentication, and admin-ready workflows. Built to mirror real business operations.',
       image:
-        'https://images.unsplash.com/photo-1557825835-70d97c4aa567?auto=format&fit=crop&w=1400&q=80',
+        'projects/ecommerce.png',
       githubUrl: 'https://github.com/FHernandez08/hpb-ecommerce-app',
       websiteUrl: 'https://hpb-ecommerce-app.vercel.app',
       // videoUrl intentionally omitted for now
@@ -20,7 +20,7 @@ export function ProjectsSection() {
       description:
         'AWS-backed API built with production patterns: cloud infrastructure, authentication, and API documentation via Swagger UI.',
       image:
-        'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=80',
+        'projects/expense-tracker.png',
       githubUrl: 'https://github.com/FHernandez08/expense-tracker-api',
       websiteUrl: 'https://nll100bzb7.execute-api.us-east-1.amazonaws.com/docs',
       skills: ['AWS', 'API Gateway', 'Lambda', 'Cognito', 'TypeScript']
@@ -33,8 +33,9 @@ export function ProjectsSection() {
       description:
         'Interactive React game built to practice state management, component design, and UI polish.',
       image:
-        'https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=1400&q=80',
+        'projects/tenzies.png',
       githubUrl: 'https://github.com/FHernandez08/tenzies',
+      websiteUrl: 'https://tenzies-ten-omega.vercel.app/',
       skills: ['React', 'UI', 'State']
     },
     {
@@ -42,19 +43,11 @@ export function ProjectsSection() {
       description:
         'Client-side meme generator with dynamic inputs and live preview to reinforce React fundamentals.',
       image:
-        'https://images.unsplash.com/photo-1520975958225-35a24d29a949?auto=format&fit=crop&w=1400&q=80',
+        'projects/meme-generator.png',
       githubUrl: 'https://github.com/FHernandez08/meme-generator',
+      websiteUrl: 'meme-generator-beta-sand.vercel.app',
       skills: ['React', 'APIs', 'Components']
     },
-    {
-      title: 'Kanban Board',
-      description:
-        'Kanban-style task board focused on clean UI, usability, and component-based architecture.',
-      image:
-        'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1400&q=80',
-      githubUrl: 'https://github.com/FHernandez08/kanban-board-app',
-      skills: ['React', 'UI', 'Architecture']
-    }
   ];
 
 
